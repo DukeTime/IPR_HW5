@@ -1,0 +1,2 @@
+NAMES              IMAGE                   STATUS              PORTS
+hse-ipr-hw5-demo   hse-ipr-hw5-mcp:local   Up About a minute   127.0.0.1:8000->8000/tcp
